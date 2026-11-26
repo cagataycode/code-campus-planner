@@ -1,0 +1,565 @@
+{
+ "version": 1,
+ "placements": [
+  {
+   "id": "hive-desk-standard-1",
+   "item": "desk-standard",
+   "x": 45.6,
+   "y": 45.2,
+   "rot": 90
+  },
+  {
+   "id": "hive-chair-office-1",
+   "item": "chair-office",
+   "x": 44.85,
+   "y": 45.2,
+   "rot": 0
+  },
+  {
+   "id": "hive-desk-standard-2",
+   "item": "desk-standard",
+   "x": 46.4,
+   "y": 45.2,
+   "rot": 270
+  },
+  {
+   "id": "hive-chair-office-2",
+   "item": "chair-office",
+   "x": 47.15,
+   "y": 45.2,
+   "rot": 0
+  },
+  {
+   "id": "hive-desk-standard-3",
+   "item": "desk-standard",
+   "x": 45.6,
+   "y": 46.8,
+   "rot": 90
+  },
+  {
+   "id": "hive-chair-office-3",
+   "item": "chair-office",
+   "x": 44.85,
+   "y": 46.8,
+   "rot": 0
+  },
+  {
+   "id": "hive-desk-standard-4",
+   "item": "desk-standard",
+   "x": 46.4,
+   "y": 46.8,
+   "rot": 270
+  },
+  {
+   "id": "hive-chair-office-4",
+   "item": "chair-office",
+   "x": 47.15,
+   "y": 46.8,
+   "rot": 0
+  },
+  {
+   "id": "hive-desk-standard-5",
+   "item": "desk-standard",
+   "x": 45.6,
+   "y": 48.4,
+   "rot": 90
+  },
+  {
+   "id": "hive-chair-office-5",
+   "item": "chair-office",
+   "x": 44.85,
+   "y": 48.4,
+   "rot": 0
+  },
+  {
+   "id": "hive-desk-standard-6",
+   "item": "desk-standard",
+   "x": 46.4,
+   "y": 48.4,
+   "rot": 270
+  },
+  {
+   "id": "hive-chair-office-6",
+   "item": "chair-office",
+   "x": 47.15,
+   "y": 48.4,
+   "rot": 0
+  },
+  {
+   "id": "hive-desk-standard-7",
+   "item": "desk-standard",
+   "x": 45.6,
+   "y": 50.0,
+   "rot": 90
+  },
+  {
+   "id": "hive-chair-office-7",
+   "item": "chair-office",
+   "x": 44.85,
+   "y": 50.0,
+   "rot": 0
+  },
+  {
+   "id": "hive-desk-standard-8",
+   "item": "desk-standard",
+   "x": 46.4,
+   "y": 50.0,
+   "rot": 270
+  },
+  {
+   "id": "hive-chair-office-8",
+   "item": "chair-office",
+   "x": 47.15,
+   "y": 50.0,
+   "rot": 0
+  },
+  {
+   "id": "hive-desk-standard-9",
+   "item": "desk-standard",
+   "x": 49.6,
+   "y": 45.2,
+   "rot": 90
+  },
+  {
+   "id": "hive-chair-office-9",
+   "item": "chair-office",
+   "x": 48.85,
+   "y": 45.2,
+   "rot": 0
+  },
+  {
+   "id": "hive-desk-standard-10",
+   "item": "desk-standard",
+   "x": 50.4,
+   "y": 45.2,
+   "rot": 270
+  },
+  {
+   "id": "hive-chair-office-10",
+   "item": "chair-office",
+   "x": 51.15,
+   "y": 45.2,
+   "rot": 0
+  },
+  {
+   "id": "hive-desk-standard-11",
+   "item": "desk-standard",
+   "x": 49.6,
+   "y": 46.8,
+   "rot": 90
+  },
+  {
+   "id": "hive-chair-office-11",
+   "item": "chair-office",
+   "x": 48.85,
+   "y": 46.8,
+   "rot": 0
+  },
+  {
+   "id": "hive-desk-standard-12",
+   "item": "desk-standard",
+   "x": 50.4,
+   "y": 46.8,
+   "rot": 270
+  },
+  {
+   "id": "hive-chair-office-12",
+   "item": "chair-office",
+   "x": 51.15,
+   "y": 46.8,
+   "rot": 0
+  },
+  {
+   "id": "hive-desk-standard-13",
+   "item": "desk-standard",
+   "x": 49.6,
+   "y": 48.4,
+   "rot": 90
+  },
+  {
+   "id": "hive-chair-office-13",
+   "item": "chair-office",
+   "x": 48.85,
+   "y": 48.4,
+   "rot": 0
+  },
+  {
+   "id": "hive-desk-standard-14",
+   "item": "desk-standard",
+   "x": 50.4,
+   "y": 48.4,
+   "rot": 270
+  },
+  {
+   "id": "hive-chair-office-14",
+   "item": "chair-office",
+   "x": 51.15,
+   "y": 48.4,
+   "rot": 0
+  },
+  {
+   "id": "hive-desk-standard-15",
+   "item": "desk-standard",
+   "x": 49.6,
+   "y": 50.0,
+   "rot": 90
+  },
+  {
+   "id": "hive-chair-office-15",
+   "item": "chair-office",
+   "x": 48.85,
+   "y": 50.0,
+   "rot": 0
+  },
+  {
+   "id": "hive-desk-standard-16",
+   "item": "desk-standard",
+   "x": 50.4,
+   "y": 50.0,
+   "rot": 270
+  },
+  {
+   "id": "hive-chair-office-16",
+   "item": "chair-office",
+   "x": 51.15,
+   "y": 50.0,
+   "rot": 0
+  },
+  {
+   "id": "hive-desk-standard-17",
+   "item": "desk-standard",
+   "x": 53.6,
+   "y": 45.2,
+   "rot": 90
+  },
+  {
+   "id": "hive-chair-office-17",
+   "item": "chair-office",
+   "x": 52.85,
+   "y": 45.2,
+   "rot": 0
+  },
+  {
+   "id": "hive-desk-standing-brown-1",
+   "item": "desk-standing-brown",
+   "x": 54.4,
+   "y": 45.2,
+   "rot": 270
+  },
+  {
+   "id": "hive-chair-office-18",
+   "item": "chair-office",
+   "x": 55.15,
+   "y": 45.2,
+   "rot": 0
+  },
+  {
+   "id": "hive-desk-standard-18",
+   "item": "desk-standard",
+   "x": 53.6,
+   "y": 46.8,
+   "rot": 90
+  },
+  {
+   "id": "hive-chair-office-19",
+   "item": "chair-office",
+   "x": 52.85,
+   "y": 46.8,
+   "rot": 0
+  },
+  {
+   "id": "hive-desk-standing-brown-2",
+   "item": "desk-standing-brown",
+   "x": 54.4,
+   "y": 46.8,
+   "rot": 270
+  },
+  {
+   "id": "hive-chair-office-20",
+   "item": "chair-office",
+   "x": 55.15,
+   "y": 46.8,
+   "rot": 0
+  },
+  {
+   "id": "hive-desk-standard-19",
+   "item": "desk-standard",
+   "x": 53.6,
+   "y": 48.4,
+   "rot": 90
+  },
+  {
+   "id": "hive-chair-office-21",
+   "item": "chair-office",
+   "x": 52.85,
+   "y": 48.4,
+   "rot": 0
+  },
+  {
+   "id": "hive-desk-standing-brown-3",
+   "item": "desk-standing-brown",
+   "x": 54.4,
+   "y": 48.4,
+   "rot": 270
+  },
+  {
+   "id": "hive-chair-office-22",
+   "item": "chair-office",
+   "x": 55.15,
+   "y": 48.4,
+   "rot": 0
+  },
+  {
+   "id": "hive-desk-standard-20",
+   "item": "desk-standard",
+   "x": 53.6,
+   "y": 50.0,
+   "rot": 90
+  },
+  {
+   "id": "hive-chair-office-23",
+   "item": "chair-office",
+   "x": 52.85,
+   "y": 50.0,
+   "rot": 0
+  },
+  {
+   "id": "hive-desk-standing-brown-4",
+   "item": "desk-standing-brown",
+   "x": 54.4,
+   "y": 50.0,
+   "rot": 270
+  },
+  {
+   "id": "hive-chair-office-24",
+   "item": "chair-office",
+   "x": 55.15,
+   "y": 50.0,
+   "rot": 0
+  },
+  {
+   "id": "hive-desk-standing-white-1",
+   "item": "desk-standing-white",
+   "x": 44.2,
+   "y": 42.0,
+   "rot": 0
+  },
+  {
+   "id": "hive-desk-standing-white-2",
+   "item": "desk-standing-white",
+   "x": 45.8,
+   "y": 42.0,
+   "rot": 0
+  },
+  {
+   "id": "hive-desk-standing-white-3",
+   "item": "desk-standing-white",
+   "x": 47.4,
+   "y": 42.0,
+   "rot": 0
+  },
+  {
+   "id": "hive-desk-standing-white-4",
+   "item": "desk-standing-white",
+   "x": 57.5,
+   "y": 45.2,
+   "rot": 90
+  },
+  {
+   "id": "hive-desk-standing-white-5",
+   "item": "desk-standing-white",
+   "x": 57.5,
+   "y": 46.8,
+   "rot": 90
+  },
+  {
+   "id": "hive-desk-standing-white-6",
+   "item": "desk-standing-white",
+   "x": 57.5,
+   "y": 50.2,
+   "rot": 90
+  },
+  {
+   "id": "hive-desk-high-1",
+   "item": "desk-high",
+   "x": 51.2,
+   "y": 43.0,
+   "rot": 180
+  },
+  {
+   "id": "hive-desk-high-2",
+   "item": "desk-high",
+   "x": 52.8,
+   "y": 43.0,
+   "rot": 180
+  },
+  {
+   "id": "hive-stool-high-1",
+   "item": "stool-high",
+   "x": 50.6,
+   "y": 42.25,
+   "rot": 0
+  },
+  {
+   "id": "hive-stool-high-2",
+   "item": "stool-high",
+   "x": 51.6,
+   "y": 42.25,
+   "rot": 0
+  },
+  {
+   "id": "hive-stool-high-3",
+   "item": "stool-high",
+   "x": 52.4,
+   "y": 42.25,
+   "rot": 0
+  },
+  {
+   "id": "hive-stool-high-4",
+   "item": "stool-high",
+   "x": 53.4,
+   "y": 42.25,
+   "rot": 0
+  },
+  {
+   "id": "hive-planter-3-1",
+   "item": "planter-3",
+   "x": 50.45,
+   "y": 43.95,
+   "rot": 0
+  },
+  {
+   "id": "hive-planter-3-2",
+   "item": "planter-3",
+   "x": 52.0,
+   "y": 43.95,
+   "rot": 0
+  },
+  {
+   "id": "hive-planter-3-3",
+   "item": "planter-3",
+   "x": 53.55,
+   "y": 43.95,
+   "rot": 0
+  },
+  {
+   "id": "hive-tv-mobile-1",
+   "item": "tv-mobile",
+   "x": 57.2,
+   "y": 38.6,
+   "rot": 90
+  },
+  {
+   "id": "hive-flipchart-1",
+   "item": "flipchart",
+   "x": 57.1,
+   "y": 40.8,
+   "rot": 90
+  },
+  {
+   "id": "hive-sofa-modular-1",
+   "item": "sofa-modular",
+   "x": 53.0,
+   "y": 38.8,
+   "rot": 270
+  },
+  {
+   "id": "hive-beanbag-1",
+   "item": "beanbag",
+   "x": 54.8,
+   "y": 37.2,
+   "rot": 0
+  },
+  {
+   "id": "hive-beanbag-2",
+   "item": "beanbag",
+   "x": 55.4,
+   "y": 39.2,
+   "rot": 0
+  },
+  {
+   "id": "hive-beanbag-3",
+   "item": "beanbag",
+   "x": 54.6,
+   "y": 40.9,
+   "rot": 0
+  },
+  {
+   "id": "hive-beanbag-4",
+   "item": "beanbag",
+   "x": 56.3,
+   "y": 41.9,
+   "rot": 0
+  },
+  {
+   "id": "hive-beanbag-5",
+   "item": "beanbag",
+   "x": 51.0,
+   "y": 40.3,
+   "rot": 0
+  },
+  {
+   "id": "hive-beanbag-6",
+   "item": "beanbag",
+   "x": 50.3,
+   "y": 41.5,
+   "rot": 0
+  },
+  {
+   "id": "hive-beanbag-7",
+   "item": "beanbag",
+   "x": 50.2,
+   "y": 39.0,
+   "rot": 0
+  },
+  {
+   "id": "hive-beanbag-8",
+   "item": "beanbag",
+   "x": 56.7,
+   "y": 36.8,
+   "rot": 0
+  },
+  {
+   "id": "hive-side-table-1",
+   "item": "side-table",
+   "x": 54.1,
+   "y": 38.9,
+   "rot": 0
+  },
+  {
+   "id": "hive-side-table-2",
+   "item": "side-table",
+   "x": 51.6,
+   "y": 37.6,
+   "rot": 0
+  },
+  {
+   "id": "hive-side-table-3",
+   "item": "side-table",
+   "x": 55.7,
+   "y": 40.5,
+   "rot": 0
+  },
+  {
+   "id": "hive-ottoman-1",
+   "item": "ottoman",
+   "x": 50.2,
+   "y": 37.4,
+   "rot": 0
+  },
+  {
+   "id": "hive-ottoman-2",
+   "item": "ottoman",
+   "x": 50.9,
+   "y": 37.4,
+   "rot": 0
+  },
+  {
+   "id": "hive-bin-recycling-1",
+   "item": "bin-recycling",
+   "x": 48.4,
+   "y": 40.0,
+   "rot": 90
+  }
+ ]
+}
